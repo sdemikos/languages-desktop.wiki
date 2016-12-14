@@ -16,6 +16,12 @@ Other interactions like in Summer and Autumn, mouse hover.
 Link to CODE
 https://github.com/sdemikos/languages-desktop/tree/master/Final_Project_2a_Ssilveira
 
+Work photos
+https://www.flickr.com/photos/demikos/30790902144/in/dateposted-public/
+
+Work video link
+https://vimeo.com/195566213
+
 Link for revision
 https://github.com/sdemikos/languages-desktop
 
@@ -23,4 +29,3 @@ https://github.com/sdemikos/languages-desktop
 
 
  
-
